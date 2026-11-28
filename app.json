@@ -1,0 +1,21 @@
+{
+  "id": "maps",
+  "name": "Maps",
+  "version": "1.0.0",
+  "category": "Navigation",
+  "brandHex": "#1E6E4E",
+  "permissions": [
+    "HardwareNetwork",
+    "StorageFiles"
+  ],
+  "services": [
+    "ILumosLocationService",
+    "ILumosSensorService",
+    "ILumosNetworkService",
+    "ILumosStorageService",
+    "ILumosDisplayService",
+    "ILumosSystemService"
+  ],
+  "sdk": "OpenSystemQuery.LUMOS.Sdk >= 1.0.0",
+  "registrar": "LUMOS.App.Maps.AppModule"
+}
